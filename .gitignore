@@ -4,4 +4,4 @@ __pycache__/
 *.pyc
 .env
 .DS_Store
-data/sandbox.json
+# data/sandbox.json
